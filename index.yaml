@@ -2,6 +2,32 @@ apiVersion: v1
 entries:
   biblioteca:
   - apiVersion: v2
+    appVersion: 1.0.1
+    created: "2026-12-27T21:14:57.852174624Z"
+    dependencies:
+    - condition: mariadb.enabled
+      name: mariadb
+      repository: oci://registry-1.docker.io/bitnamicharts
+      version: 20.5.9
+    description: A comic books library
+    digest: 5aa429abeb734a8aed4e587a27809ffdcf1002365076c5d015e36f9509aa7c4a
+    home: https://biblioverse.github.io/biblioteca/
+    icon: https://biblioverse.github.io/biblioteca/favicon.svg
+    keywords:
+    - comics
+    - ebooks
+    - php
+    maintainers:
+    - email: stephane.goetz@onigoetz.ch
+      name: onigoetz
+    name: biblioteca
+    sources:
+    - https://github.com/biblioverse/helm
+    - https://github.com/biblioverse/biblioteca-docker
+    urls:
+    - https://github.com/biblioverse/helm/releases/download/biblioteca-0.8.2/biblioteca-0.8.2.tgz
+    version: 0.8.2
+  - apiVersion: v2
     appVersion: 1.0.0
     created: "2026-12-27T09:12:26.518218159Z"
     dependencies:
@@ -352,4 +378,4 @@ entries:
     urls:
     - https://github.com/biblioverse/helm/releases/download/biblioteca-0.1.0/biblioteca-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-27T09:12:26.518278929Z"
+generated: "2026-12-27T21:14:57.852228965Z"
