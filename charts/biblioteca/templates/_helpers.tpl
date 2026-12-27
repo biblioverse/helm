@@ -85,7 +85,7 @@ Create environment variables used to configure the biblioteca container.
   {{- else }}
   valueFrom:
     secretKeyRef:
-      name: {{ printf "%s-appsecret" .Release.Name }}
+      name: {{ printf "%s-appsecret" (include "biblioteca.fullname" .) }}
       key: "app-secret"
   {{- end }}
 - name: MESSENGER_TRANSPORT_DSN
