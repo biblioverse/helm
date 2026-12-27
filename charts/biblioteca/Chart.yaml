@@ -1,6 +1,6 @@
 apiVersion: v2
 # renovate: image=ghcr.io/biblioverse/biblioteca
-appVersion: 1.0.0
+appVersion: 1.0.1
 dependencies:
 - condition: mariadb.enabled
   name: mariadb
@@ -20,4 +20,4 @@ name: biblioteca
 sources:
 - https://github.com/biblioverse/helm
 - https://github.com/biblioverse/biblioteca-docker
-version: 0.8.1
+version: 0.8.2
