@@ -8,6 +8,7 @@ dependencies:
   version: 20.5.9
 description: A comic books library
 home: https://biblioverse.github.io/biblioteca/
+icon: https://biblioverse.github.io/biblioteca/favicon.svg
 keywords:
 - comics
 - ebooks

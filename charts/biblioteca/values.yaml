@@ -203,6 +203,14 @@ mariadb:
   global:
     # overwrites the primary.persistence.storageClass value
     defaultStorageClass: ""
+    security:
+      # Required to use the bitnamilegacy image below, Bitnami's chart refuses non-default images otherwise
+      allowInsecureImages: true
+
+  # Bitnami removed versioned tags from docker.io/bitnami/mariadb, the frozen copies live in bitnamilegacy.
+  # This image receives no security updates, see https://github.com/biblioverse/helm/issues/49
+  image:
+    repository: bitnamilegacy/mariadb
 
   auth:
     database: biblioteca
